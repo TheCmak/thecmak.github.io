@@ -9,7 +9,7 @@
 8,18,Self-tapping PC fan screws,Any standard,,"8 for the fans, 6 to join the housing to the front rack, 4 for the cover"
 9,16,"BT3x12 self-tapping screws, button head","Bambu Lab AA144, pack of 20",https://ca.store.bambulab.com/products/bt3-button-head-cap-self-tapping-screw-bhcs,"12 for the SATA adapters (2 each), 4 for the UHP-200-12. Threads straight into the 2.5 mm printed holes. H2 hex bit"
 10,1,3M VHB double-sided tape,Any,,Holds the Lenovo power brick on the rear wall of the housing
-11,2,M3 countersunk screws for IEC inlet,M3 x 8 mm,,"Self-taps into the printed holes, no inserts needed. Don't go longer than 8 mm"
+11,2,M3 countersunk screws for IEC inlet,"M3 x 8 mm. Optional source: Bambu Lab AA086, pack of 20",https://us.store.bambulab.com/products/m3-flat-head-cap-machine-screws-fhcs,"Self-taps into the printed holes, no inserts needed. Don't go longer than 8 mm. H2 hex bit if you use the Bambu ones"
 12,6,Wago 3-way connector,221-413,,"3 for mains (live, neutral, ground), 1 for 12 V, 1 for 5 V, 1 for DC ground. Add one more if the fan controller is wired in directly"
 13,1,Wago 5-way connector,221-415,,"DC ground, shared with one 3-way"
 14,1,"PWM fan controller, SATA power input",Any,,"Set by hand, not by the PC. Leave it outside the case if you want to change the fan speed easily"
