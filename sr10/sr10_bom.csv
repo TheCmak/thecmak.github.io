@@ -1,16 +1,16 @@
 ﻿item,qty,part,part_number,link,notes
-1,1,Mean Well 120 VAC to 12 VDC power supply,UHP-200-12,,
+1,1,"Mean Well mains (90-264 VAC) to 12 VDC power supply, 200 W",UHP-200-12,,
 2,1,Mean Well 12 V to 5 V converter,NID100-5,,
 3,2,"Same Sky (formerly CUI Devices) 80 x 25 mm fan, 12 V, PWM",CFM-8025BG-170-517-22,https://www.sameskydevices.com/product/thermal-management/dc-fans/axial-fans/cfm-8025bg-170-517-22,"72 CFM, 0.84 inH2O, 7000 RPM, up to 0.75 A each. Loud at full speed (51.8 dBA). Any 80 mm PWM fan with high static pressure should work"
 4,3,"Spade sockets for the IEC inlet, 4.8 mm (0.187 in)","TE 2392417-1, or any that fit",,"For 4.8 x 0.8 mm tabs, 22-18 AWG wire. Has a locking tab"
 5,1,"Schurter IEC C14 inlet with switch, screw mount",DC11.0001.003 (1-pole) or DC11.0001.001 (2-pole),,"Either works, with the same mounting. This build uses the 1-pole"
-6,1,"Littelfuse automotive mini fuse, 5 A",0MIN005.V,,"Between the UHP-200-12 and the NID100-5. 12 V side only, never mains"
+6,1,"Littelfuse automotive mini fuse, 5 A",0MIN005.V,,"Between the UHP-200-12 and the NID100-5. 12 V side only, never mains. Use 7.5 A (0MIN07.5V) if the fan controller is wired in directly"
 7,6,SATA adapter,Any that fits the mount,,Check it against the model before buying
 8,18,Self-tapping PC fan screws,Any standard,,"8 for the fans, 6 to join the housing to the front rack, 4 for the cover"
 9,16,"BT3x12 self-tapping screws, button head","Bambu Lab AA144, pack of 20",https://ca.store.bambulab.com/products/bt3-button-head-cap-self-tapping-screw-bhcs,"12 for the SATA adapters (2 each), 4 for the UHP-200-12. Threads straight into the 2.5 mm printed holes. H2 hex bit"
-10,1,3M VHB double-sided tape,Any,,Holds the Lenovo power brick in the rear housing
+10,1,3M VHB double-sided tape,Any,,Holds the Lenovo power brick on the rear wall of the housing
 11,2,M3 countersunk screws for IEC inlet,M3 x 8 mm,,"Self-taps into the printed holes, no inserts needed. Don't go longer than 8 mm"
-12,6,Wago 3-way connector,221-413,,"3 for mains (live, neutral, ground), 1 for 12 V, 1 for 5 V, 1 for DC ground"
+12,6,Wago 3-way connector,221-413,,"3 for mains (live, neutral, ground), 1 for 12 V, 1 for 5 V, 1 for DC ground. Add one more if the fan controller is wired in directly"
 13,1,Wago 5-way connector,221-415,,"DC ground, shared with one 3-way"
 14,1,"PWM fan controller, SATA power input",Any,,"Set by hand, not by the PC. Leave it outside the case if you want to change the fan speed easily"
 15,1,"6-port ASM1166 SATA card, PCIe or NVMe (M.2)",Any,,This build uses a 10Gtek PCIe card. Low-profile SATA cables recommended
@@ -31,3 +31,5 @@
 30,2,"Spade sockets for the fuse, 2.8 mm (0.110 in)",Any that fit,,The mini fuse has 2.8 x 0.8 mm blades. The 4.8 mm inlet sockets are too wide to grip them
 31,1,"RJ45 keystone coupler, female to female, Cat6","Any slim type, about 16 mm wide",,"Snaps into the rear wall. A coupler, not a punch-down jack"
 32,1,"Short Ethernet patch cable, Cat6, about 1 ft",Any,,From the PC to the keystone coupler
+33,1 each,"Optional, instead of soldering the NID100-5: 6-position and 7-position housings, 2.54 mm",TE 104257-5 (6) and TE 104257-6 (7),,"6-position: https://www.digikey.com/en/products/detail/te-connectivity-amp-connectors/104257-5/298812 and 7-position: https://www.digikey.com/en/products/detail/te-connectivity-amp-connectors/104257-6/298805 at DigiKey. The 6-position is for pins 1-6, the 7-position for pins 7-13"
+34,10,"Optional, for item 33: crimp contacts, 20-24 AWG, gold",TE 1-104479-0,,"Buy a few spares. Up to 3 A each. Use 22 AWG wire with insulation no thicker than 1.5 mm across, such as UL1061. Needs a suitable crimp tool. Made for short pins: many other 2.54 mm connectors need longer pins than the NID100-5 has"
