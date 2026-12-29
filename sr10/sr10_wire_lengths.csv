@@ -1,18 +1,18 @@
 ﻿wire,function,from,to,colour_in_3d_model,type,routed_mm,cut_mm,cut_in,notes
-1,left column 12 V,12 V Wago,"left column SATA power, top to bottom",yellow,18 AWG UL1007,200,250,9.8,One continuous wire through all three connectors
-2,left column 5 V,5 V Wago,"left column SATA power, top to bottom",red,18 AWG UL1007,196,245,9.6,One continuous wire through all three connectors
-3,left column ground 1 (pins 4-6),ground Wago (5-way),"left column SATA power, top to bottom",grey,18 AWG UL1007,182,230,9.1,One continuous wire through all three connectors
-4,left column ground 2 (pins 10-12),ground Wago (3-way),"left column SATA power, top to bottom",grey,18 AWG UL1007,189,240,9.4,One continuous wire through all three connectors
-5,right column 12 V,12 V Wago,"right column SATA power, top to bottom",yellow,18 AWG UL1007,307,370,14.6,One continuous wire through all three connectors
-6,right column 5 V,5 V Wago,"right column SATA power, top to bottom",red,18 AWG UL1007,270,330,13.0,One continuous wire through all three connectors
-7,right column ground 1 (pins 4-6),ground Wago (5-way),"right column SATA power, top to bottom",grey,18 AWG UL1007,288,345,13.6,One continuous wire through all three connectors
-8,right column ground 2 (pins 10-12),ground Wago (3-way),"right column SATA power, top to bottom",grey,18 AWG UL1007,285,345,13.6,One continuous wire through all three connectors
-9,12 V drives,UHP-200-12 +V (terminal 4),12 V Wago,yellow,18 AWG UL1007,32,80,3.1,
-10,12 V to fuse,UHP-200-12 +V (terminal 3),fuse side A,orange,18 AWG UL1007,60,110,4.3,
-11,12 V fused,fuse side B,NID100-5 12 V in (pins 9-10),orange,18 AWG UL1007,103,155,6.1,
-12,5 V out,NID100-5 5 V out (pins 1-4),5 V Wago,red,18 AWG UL1007,87,140,5.5,
-13,ground converter,NID100-5 ground (pins 5-8),ground Wago (5-way),grey,18 AWG UL1007,70,120,4.7,
-14,ground supply 1,UHP-200-12 -V (terminal 2),ground Wago (5-way),grey,18 AWG UL1007,51,100,3.9,
+1,left column 12 V,12 V Wago,"left column SATA power, top to bottom",yellow,18 AWG UL1007,192,240,9.4,One continuous wire through all three connectors
+2,left column 5 V,5 V Wago,"left column SATA power, top to bottom",red,18 AWG UL1007,194,245,9.6,One continuous wire through all three connectors
+3,left column ground 1 (pins 4-6),ground Wago (5-way),"left column SATA power, top to bottom",grey,18 AWG UL1007,165,210,8.3,One continuous wire through all three connectors
+4,left column ground 2 (pins 10-12),ground Wago (3-way),"left column SATA power, top to bottom",grey,18 AWG UL1007,179,225,8.9,One continuous wire through all three connectors
+5,right column 12 V,12 V Wago,"right column SATA power, top to bottom",yellow,18 AWG UL1007,306,365,14.4,One continuous wire through all three connectors
+6,right column 5 V,5 V Wago,"right column SATA power, top to bottom",red,18 AWG UL1007,275,335,13.2,One continuous wire through all three connectors
+7,right column ground 1 (pins 4-6),ground Wago (5-way),"right column SATA power, top to bottom",grey,18 AWG UL1007,216,270,10.6,One continuous wire through all three connectors
+8,right column ground 2 (pins 10-12),ground Wago (3-way),"right column SATA power, top to bottom",grey,18 AWG UL1007,290,350,13.8,One continuous wire through all three connectors
+9,12 V drives,UHP-200-12 +V (terminal 4),12 V Wago,yellow,18 AWG UL1007,33,80,3.1,
+10,12 V to fuse,UHP-200-12 +V (terminal 3),fuse side A,orange,18 AWG UL1007,61,110,4.3,
+11,12 V fused,fuse side B,NID100-5 12 V in (pins 9-10),orange,18 AWG UL1007,110,165,6.5,
+12,5 V out,NID100-5 5 V out (pins 1-4),5 V Wago,red,18 AWG UL1007,88,140,5.5,
+13,ground converter,NID100-5 ground (pins 5-8),ground Wago (5-way),grey,18 AWG UL1007,151,210,8.3,
+14,ground supply 1,UHP-200-12 -V (terminal 2),ground Wago (5-way),grey,18 AWG UL1007,118,170,6.7,
 15,ground supply 2,UHP-200-12 -V (terminal 1),ground Wago (3-way),grey,18 AWG UL1007,24,70,2.8,
 16,mains live,IEC inlet live,live Wago,brown,18 AWG mains rated,48,95,3.7,
 17,mains live,UHP-200-12 live (terminal 1),live Wago,brown,18 AWG mains rated,32,80,3.1,
@@ -20,9 +20,9 @@
 19,mains neutral,IEC inlet neutral,neutral Wago,white,18 AWG mains rated,41,90,3.5,
 20,mains neutral,UHP-200-12 neutral (terminal 2),neutral Wago,white,18 AWG mains rated,53,100,3.9,
 21,mains neutral,C5 plug neutral,neutral Wago,white,18 AWG mains rated,80,130,5.1,
-22,mains ground,IEC inlet ground,mains ground Wago,green,18 AWG mains rated,49,95,3.7,
+22,mains ground,IEC inlet ground,mains ground Wago,green,18 AWG mains rated,50,95,3.7,
 23,mains ground,UHP-200-12 ground (terminal 3),mains ground Wago,green,18 AWG mains rated,49,95,3.7,
 24,mains ground,C5 plug ground,mains ground Wago,green,18 AWG mains rated,54,100,3.9,
-,TOTAL low voltage,,,,,,3130,123.2,10.3 ft
+,TOTAL low voltage,,,,,,3185,125.4,10.4 ft
 ,TOTAL mains,,,,,,890,35.0,2.9 ft
 ,NOTE,,,,,,,,"Estimated from the CAD model, not measured on a build. Cut lengths include stripping and slack. Dry-fit before cutting. Fan, fan controller and SATA data cables are not included."

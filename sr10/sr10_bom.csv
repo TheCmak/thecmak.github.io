@@ -2,29 +2,32 @@
 1,1,Mean Well 120 VAC to 12 VDC power supply,UHP-200-12,,
 2,1,Mean Well 12 V to 5 V converter,NID100-5,,
 3,2,"Same Sky (formerly CUI Devices) 80 x 25 mm fan, 12 V, PWM",CFM-8025BG-170-517-22,https://www.sameskydevices.com/product/thermal-management/dc-fans/axial-fans/cfm-8025bg-170-517-22,"72 CFM, 0.84 inH2O, 7000 RPM, up to 0.75 A each. Loud at full speed (51.8 dBA). Any 80 mm PWM fan with high static pressure should work"
-4,5,Spade sockets (quick-disconnect terminals),Any that fit,,"3 for the IEC inlet (4.8 x 0.8 mm tabs), 2 for the fuse. This build used TE sockets with a locking tab"
+4,3,"Spade sockets for the IEC inlet, 4.8 mm (0.187 in)","TE 2392417-1, or any that fit",,"For 4.8 x 0.8 mm tabs, 22-18 AWG wire. Has a locking tab"
 5,1,"Schurter IEC C14 inlet with switch, screw mount",DC11.0001.003 (1-pole) or DC11.0001.001 (2-pole),,"Either works, with the same mounting. This build uses the 1-pole"
 6,1,"Littelfuse automotive mini fuse, 5 A",0MIN005.V,,"Between the UHP-200-12 and the NID100-5. 12 V side only, never mains"
 7,6,SATA adapter,Any that fits the mount,,Check it against the model before buying
 8,18,Self-tapping PC fan screws,Any standard,,"8 for the fans, 6 to join the housing to the front rack, 4 for the cover"
-9,12,"BT3x12 self-tapping screws, button head (2 per SATA adapter)","Bambu Lab AA144, pack of 20",https://ca.store.bambulab.com/products/bt3-button-head-cap-self-tapping-screw-bhcs,Threads straight into the 2.5 mm printed holes. H2 hex bit
-10,1,3M VHB double-sided tape,,,Holds the power supply in the rear housing
+9,16,"BT3x12 self-tapping screws, button head","Bambu Lab AA144, pack of 20",https://ca.store.bambulab.com/products/bt3-button-head-cap-self-tapping-screw-bhcs,"12 for the SATA adapters (2 each), 4 for the UHP-200-12. Threads straight into the 2.5 mm printed holes. H2 hex bit"
+10,1,3M VHB double-sided tape,Any,,Holds the Lenovo power brick in the rear housing
 11,2,M3 countersunk screws for IEC inlet,M3 x 8 mm,,"Self-taps into the printed holes, no inserts needed. Don't go longer than 8 mm"
 12,6,Wago 3-way connector,221-413,,"3 for mains (live, neutral, ground), 1 for 12 V, 1 for 5 V, 1 for DC ground"
 13,1,Wago 5-way connector,221-415,,"DC ground, shared with one 3-way"
-14,1,"PWM fan controller, SATA power input",Any,,"Wire in directly, or add a seventh item 16 and plug it in"
+14,1,"PWM fan controller, SATA power input",Any,,"Set by hand, not by the PC. Leave it outside the case if you want to change the fan speed easily"
 15,1,"6-port ASM1166 SATA card, PCIe or NVMe (M.2)",Any,,This build uses a 10Gtek PCIe card. Low-profile SATA cables recommended
 16,6,"SATA power connector, 15-pin, punch-down (IDC), 18 AWG",Molex 67926-0001,,Or equivalent. Must match the wire gauge. Replaces ready-made splitter cables
 17,4,Pass-through cap for item 16,Molex 67926-0041,,First two connectors in each column
 18,2,End cap for item 16,Molex 67926-0040,,Last connector in each column
 19,12 ft,"18 AWG stranded wire, UL1007, for 12 V, 5 V and DC ground",Any,,See the wire length list. Includes a little spare
 20,4 ft,"18 AWG stranded wire, mains rated, for live, neutral and ground",Any,,See the wire length list. Includes a little spare
-21,7,Ring terminals,Any,,"For the UHP-200-12: 3 on the AC input, 4 on the DC output. Match your wire gauge and the terminal screws"
+21,7,"Ring terminals, 22-16 AWG, uninsulated, 3.7 mm hole, 5.5 mm wide",TE 34105,https://www.te.com/en/product-34105.html,"For the UHP-200-12: 3 on the AC input (M3 screws), 4 on the DC output (M3.5 screws). For 18 AWG wire. If you substitute, keep the ring under 6 mm wide and about 11 mm long overall. Needs a crimp tool for uninsulated terminals"
 22,6,"Dell 3.5"" drive caddy, PowerEdge 11th to 13th gen (R710, R720, R730)",F238F or KG1CH,,"This build used R730 caddies. Also sold as X968D or G302D. Not X7K8W, which is the 14th gen and newer style"
 23,1,Lenovo Tiny (USFF) PC with a PCIe riser,Any,,The CAD uses an M920. An NVMe SATA card goes in the M.2 slot instead of the riser
 24,1,IEC C5 cable,Any,,Cut to fit inside the enclosure
 25,6,SATA data cable,Any,,Low profile
-26,,Heat shrink,,,Spade sockets on the IEC inlet and the fuse
+26,1 ft each,"Heat shrink, 3:1, adhesive-lined, rated 600 V","5/16 in (7.9 mm), 1/4 in (6.4 mm) and 3/16 in (4.8 mm)",,"5/16 in for the three inlet spade sockets, 1/4 in for the two fuse sockets, 3/16 in for the ring terminal barrels. Cut about 30 mm (1.2 in) for each socket, long enough to cover the whole socket and the crimp. Slide it on before crimping"
 27,1,"Lenovo power brick, 65 W or smaller",OEM preferred,,Larger or third-party bricks may not fit the rear housing
 28,1,C13 power cord,Any,,
 29,12,Rack screws,"M6, or to suit your rack",,"6 for the front, 6 for the rear supports"
+30,2,"Spade sockets for the fuse, 2.8 mm (0.110 in)",Any that fit,,The mini fuse has 2.8 x 0.8 mm blades. The 4.8 mm inlet sockets are too wide to grip them
+31,1,"RJ45 keystone coupler, female to female, Cat6","Any slim type, about 16 mm wide",,"Snaps into the rear wall. A coupler, not a punch-down jack"
+32,1,"Short Ethernet patch cable, Cat6, about 1 ft",Any,,From the PC to the keystone coupler
